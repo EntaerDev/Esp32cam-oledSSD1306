@@ -1,0 +1,32 @@
+# ==== PlatformIO Build Files ====
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# ==== VSCode ====
+.vscode/
+!.vscode/settings.json   # mantém configs úteis para iniciantes
+!.vscode/extensions.json # recomenda extensões para o projeto
+
+# ==== Python Cache ====
+*.pyc
+__pycache__/
+
+# ==== Editor Temporários ====
+*.swp
+*.swo
+*~
+
+# ==== Sistema ====
+.DS_Store
+Thumbs.db
+
+# ==== Ambientes virtuais ====
+*/env
+env/
+venv/
+.venv/
+venv_old/
+ENV/
+env.bak/
+venv.bak/
